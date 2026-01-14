@@ -1,0 +1,29 @@
+# NativeScript
+platforms/
+node_modules/
+hooks/
+*.log
+*.js.map
+*.d.ts
+!webpack.config.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.apk
+*.ipa
+
+# Environment
+.env
+.env.local
